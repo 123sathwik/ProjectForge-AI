@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "605098699262",
+    "project_id": "projectpilotai-aa2b9",
+    "storage_bucket": "projectpilotai-aa2b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:605098699262:android:c74f1af6d4e6742d4638af",
+        "android_client_info": {
+          "package_name": "com.projectpilot.ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "605098699262-430hei35dlpdfa63fp3cavrvmb8m46g2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCl_y9NXo6bwQRVNCeS40LWWpFmTRgpqN0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "605098699262-430hei35dlpdfa63fp3cavrvmb8m46g2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

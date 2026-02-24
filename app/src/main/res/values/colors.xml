@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#808080</color>
+
+    <!-- Material Dark Palette -->
+    <color name="primary">#0D1117</color>
+    <color name="primaryVariant">#010409</color>
+    <color name="secondary">#58A6FF</color>
+    <color name="accent">#58A6FF</color>
+    <color name="background">#0D1117</color>
+    <color name="surface">#161B22</color>
+    <color name="card_background">#161B22</color>
+    
+    <!-- ✅ Required for Legacy Linkage & User Request -->
+    <color name="textPrimary">#E6EDF3</color>
+    <color name="textSecondary">#9BA1A6</color>
+    <color name="backgroundDark">#0D1117</color>
+    <color name="cardBackground">#161B22</color>
+    <color name="accentBlue">#58A6FF</color>
+
+    <!-- Internal consistency -->
+    <color name="text_primary">#E6EDF3</color>
+    <color name="text_secondary">#9BA1A6</color>
+    <color name="colorOutline">#30363D</color>
+    <color name="divider">#30363D</color>
+    <color name="nav_selected">#58A6FF</color>
+</resources>

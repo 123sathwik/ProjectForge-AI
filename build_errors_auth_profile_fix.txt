@@ -1,0 +1,579 @@
+﻿To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.4/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:processDebugGoogleServices UP-TO-DATE
+> Task :app:packageDebugResources
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :app:mergeDebugResources
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug
+> Task :app:parseDebugLocalResources
+> Task :app:processDebugMainManifest
+> Task :app:dataBindingGenBaseClassesDebug
+> Task :app:processDebugManifest
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :app:mergeLibDexDebug UP-TO-DATE
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :app:mergeDebugNativeLibs NO-SOURCE
+> Task :app:stripDebugDebugSymbols NO-SOURCE
+> Task :app:validateSigningDebug UP-TO-DATE
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :app:processDebugManifestForPackage
+> Task :app:processDebugResources
+> Task :app:kaptGenerateStubsDebugKotlin
+> Task :app:kaptDebugKotlin
+
+> Task :app:compileDebugKotlin
+./gradlew : e: java.la
+ng.IllegalStateExcepti
+on: Could not read 
+file: C:/Users/Admin/O
+neDrive/ProjectForge A
+I/app/build/tmp/kotlin
+-classes/debug/com/pro
+jectpilot/ai/data/mode
+l/ProjectEntity.class;
+ size in bytes: 0; 
+file type: CLASS
+At line:1 char:1
++ ./gradlew 
+assembleDebug 
+--no-daemon 2>&1 | 
+Out-File -FilePath 
+build_e ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (e: java.la   
+ ng.Il...ile type:    
+ CLASS:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+	at org.jetbrains.kotl
+in.load.kotlin.Virtual
+FileKotlinClass$Factor
+y.logFileReadingErrorM
+essage(VirtualFileKotl
+inClass.kt:77)
+	at org.jetbrains.kotl
+in.load.kotlin.Virtual
+FileKotlinClass$Factor
+y.access$logFileReadin
+gErrorMessage(VirtualF
+ileKotlinClass.kt:46)
+	at org.jetbrains.kotl
+in.load.kotlin.Virtual
+FileKotlinClass.getFil
+eContents(VirtualFileK
+otlinClass.kt:38)
+	at org.jetbrains.kotl
+in.load.kotlin.FileBas
+edKotlinClass.visitMem
+bers(FileBasedKotlinCl
+ass.java:229)
+	at org.jetbrains.kotl
+in.load.kotlin.Abstrac
+tBinaryClassAnnotation
+AndConstantLoader.load
+AnnotationsAndInitiali
+zers(AbstractBinaryCla
+ssAnnotationAndConstan
+tLoader.kt:98)
+	at org.jetbrains.kotl
+in.load.kotlin.Abstrac
+tBinaryClassAnnotation
+AndConstantLoader.acce
+ss$loadAnnotationsAndI
+nitializers(AbstractBi
+naryClassAnnotationAnd
+ConstantLoader.kt:25)
+	at org.jetbrains.kotl
+in.load.kotlin.Abstrac
+tBinaryClassAnnotation
+AndConstantLoader$stor
+age$1.invoke(AbstractB
+inaryClassAnnotationAn
+dConstantLoader.kt:33)
+	at org.jetbrains.kotl
+in.load.kotlin.Abstrac
+tBinaryClassAnnotation
+AndConstantLoader$stor
+age$1.invoke(AbstractB
+inaryClassAnnotationAn
+dConstantLoader.kt:32)
+	at org.jetbrains.kotl
+in.storage.LockBasedSt
+orageManager$MapBasedM
+emoizedFunction.invoke
+(LockBasedStorageManag
+er.java:578)
+	at org.jetbrains.kotl
+in.storage.LockBasedSt
+orageManager$MapBasedM
+emoizedFunctionToNotNu
+ll.invoke(LockBasedSto
+rageManager.java:651)
+	at org.jetbrains.kotl
+in.load.kotlin.Abstrac
+tBinaryClassAnnotation
+AndConstantLoader.getA
+nnotationsContainer(Ab
+stractBinaryClassAnnot
+ationAndConstantLoader
+.kt:36)
+	at org.jetbrains.kotl
+in.load.kotlin.Abstrac
+tBinaryClassAnnotation
+AndConstantLoader.getA
+nnotationsContainer(Ab
+stractBinaryClassAnnot
+ationAndConstantLoader
+.kt:25)
+	at org.jetbrains.kotl
+in.load.kotlin.Abstrac
+tBinaryClassAnnotation
+Loader.findClassAndLoa
+dMemberAnnotations(Abs
+tractBinaryClassAnnota
+tionLoader.kt:148)
+	at org.jetbrains.kotl
+in.load.kotlin.Abstrac
+tBinaryClassAnnotation
+Loader.loadPropertyAnn
+otations(AbstractBinar
+yClassAnnotationLoader
+.kt:113)
+	at org.jetbrains.kotl
+in.load.kotlin.Abstrac
+tBinaryClassAnnotation
+Loader.loadPropertyBac
+kingFieldAnnotations(A
+bstractBinaryClassAnno
+tationLoader.kt:83)
+	at org.jetbrains.kotl
+in.serialization.deser
+ialization.MemberDeser
+ializer$getPropertyFie
+ldAnnotations$1.invoke
+(MemberDeserializer.kt
+:306)
+	at org.jetbrains.kotl
+in.serialization.deser
+ialization.MemberDeser
+ializer$getPropertyFie
+ldAnnotations$1.invoke
+(MemberDeserializer.kt
+:301)
+	at org.jetbrains.kotl
+in.storage.LockBasedSt
+orageManager$LockBased
+LazyValue.invoke(LockB
+asedStorageManager.jav
+a:408)
+	at org.jetbrains.kotl
+in.storage.LockBasedSt
+orageManager$LockBased
+NotNullLazyValue.invok
+e(LockBasedStorageMana
+ger.java:527)
+	at org.jetbrains.kotl
+in.storage.StorageKt.g
+etValue(storage.kt:42)
+	at org.jetbrains.kotl
+in.serialization.deser
+ialization.descriptors
+.DeserializedAnnotatio
+ns.getAnnotations(Dese
+rializedAnnotations.kt
+:28)
+	at org.jetbrains.kotl
+in.serialization.deser
+ialization.descriptors
+.DeserializedAnnotatio
+ns.iterator(Deserializ
+edAnnotations.kt:32)
+	at org.jetbrains.kotl
+in.descriptors.annotat
+ions.Annotations$Defau
+ltImpls.findAnnotation
+(Annotations.kt:124)
+	at org.jetbrains.kotl
+in.serialization.deser
+ialization.descriptors
+.DeserializedAnnotatio
+ns.findAnnotation(Dese
+rializedAnnotations.kt
+:24)
+	at org.jetbrains.kotl
+in.resolve.jvm.annotat
+ions.JvmAnnotationUtil
+Kt.findJvmFieldAnnotat
+ion(jvmAnnotationUtil.
+kt:52)
+	at org.jetbrains.kotl
+in.resolve.jvm.annotat
+ions.JvmAnnotationUtil
+Kt.hasJvmFieldAnnotati
+on(jvmAnnotationUtil.k
+t:55)
+	at org.jetbrains.kotl
+in.backend.jvm.JvmGene
+ratorExtensionsImpl.is
+PropertyWithPlatformFi
+eld(JvmGeneratorExtens
+ionsImpl.kt:114)
+	at org.jetbrains.kotl
+in.ir.declarations.laz
+y.IrLazyProperty.<init
+>(IrLazyProperty.kt:51
+)
+	at org.jetbrains.kotl
+in.ir.util.Declaration
+StubGenerator$generate
+PropertyStub$1.invoke(
+DeclarationStubGenerat
+or.kt:147)
+	at org.jetbrains.kotl
+in.ir.util.Declaration
+StubGenerator$generate
+PropertyStub$1.invoke(
+DeclarationStubGenerat
+or.kt:144)
+	at org.jetbrains.kotl
+in.ir.util.SymbolTable
+.declareProperty(Symbo
+lTable.kt:1671)
+	at org.jetbrains.kotl
+in.ir.util.Declaration
+StubGenerator.generate
+PropertyStub(Declarati
+onStubGenerator.kt:144
+)
+	at org.jetbrains.kotl
+in.ir.util.Declaration
+StubGenerator.generate
+FunctionStub(Declarati
+onStubGenerator.kt:188
+)
+	at org.jetbrains.kotl
+in.ir.util.Declaration
+StubGenerator.generate
+FunctionStub$default(D
+eclarationStubGenerato
+r.kt:181)
+	at org.jetbrains.kotl
+in.ir.util.Declaration
+StubGenerator.generate
+MemberStub(Declaration
+StubGenerator.kt:114)
+	at org.jetbrains.kotl
+in.ir.backend.jvm.seri
+alization.JvmIrLinker$
+JvmCurrentModuleDeseri
+alizer.declareIrSymbol
+(JvmIrLinker.kt:119)
+	at org.jetbrains.kotl
+in.backend.common.seri
+alization.KotlinIrLink
+er.findDeserializedDec
+larationForSymbol(Kotl
+inIrLinker.kt:119)
+	at org.jetbrains.kotl
+in.backend.common.seri
+alization.KotlinIrLink
+er.deserializeOrResolv
+eDeclaration(KotlinIrL
+inker.kt:158)
+	at org.jetbrains.kotl
+in.ir.backend.jvm.seri
+alization.JvmIrLinker.
+getDeclaration(JvmIrLi
+nker.kt:104)
+	at org.jetbrains.kotl
+in.ir.util.ExternalDep
+endenciesGenerator.gen
+erateUnboundSymbolsAsD
+ependencies(ExternalDe
+pendenciesGenerator.kt
+:37)
+	at org.jetbrains.kotl
+in.psi2ir.generators.M
+oduleGenerator.generat
+eUnboundSymbolsAsDepen
+dencies(ModuleGenerato
+r.kt:58)
+	at org.jetbrains.kotl
+in.psi2ir.Psi2IrTransl
+ator.generateModuleFra
+gment(Psi2IrTranslator
+.kt:102)
+	at org.jetbrains.kotl
+in.backend.jvm.JvmIrCo
+degenFactory.convertTo
+Ir(JvmIrCodegenFactory
+.kt:255)
+	at org.jetbrains.kotl
+in.backend.jvm.JvmIrCo
+degenFactory.convertTo
+Ir(JvmIrCodegenFactory
+.kt:59)
+	at org.jetbrains.kotl
+in.cli.jvm.compiler.Ko
+tlinToJVMBytecodeCompi
+ler.convertToIr(Kotlin
+ToJVMBytecodeCompiler.
+kt:224)
+	at org.jetbrains.kotl
+in.cli.jvm.compiler.Ko
+tlinToJVMBytecodeCompi
+ler.compileModules$cli
+(KotlinToJVMBytecodeCo
+mpiler.kt:101)
+	at org.jetbrains.kotl
+in.cli.jvm.compiler.Ko
+tlinToJVMBytecodeCompi
+ler.compileModules$cli
+$default(KotlinToJVMBy
+tecodeCompiler.kt:47)
+	at org.jetbrains.kotl
+in.cli.jvm.K2JVMCompil
+er.doExecute(K2JVMComp
+iler.kt:168)
+	at org.jetbrains.kotl
+in.cli.jvm.K2JVMCompil
+er.doExecute(K2JVMComp
+iler.kt:53)
+	at org.jetbrains.kotl
+in.cli.common.CLICompi
+ler.execImpl(CLICompil
+er.kt:100)
+	at org.jetbrains.kotl
+in.cli.common.CLICompi
+ler.execImpl(CLICompil
+er.kt:46)
+	at org.jetbrains.kotl
+in.cli.common.CLITool.
+exec(CLITool.kt:101)
+	at org.jetbrains.kotl
+in.incremental.Increme
+ntalJvmCompilerRunner.
+runCompiler(Incrementa
+lJvmCompilerRunner.kt:
+460)
+	at org.jetbrains.kotl
+in.incremental.Increme
+ntalJvmCompilerRunner.
+runCompiler(Incrementa
+lJvmCompilerRunner.kt:
+62)
+	at org.jetbrains.kotl
+in.incremental.Increme
+ntalCompilerRunner.doC
+ompile(IncrementalComp
+ilerRunner.kt:476)
+	at org.jetbrains.kotl
+in.incremental.Increme
+ntalCompilerRunner.com
+pileImpl(IncrementalCo
+mpilerRunner.kt:399)
+	at org.jetbrains.kotl
+in.incremental.Increme
+ntalCompilerRunner.try
+CompileIncrementally$l
+ambda$4$compile(Increm
+entalCompilerRunner.kt
+:230)
+	at org.jetbrains.kotl
+in.incremental.Increme
+ntalCompilerRunner.try
+CompileIncrementally(I
+ncrementalCompilerRunn
+er.kt:246)
+	at org.jetbrains.kotl
+in.incremental.Increme
+ntalCompilerRunner.com
+pile(IncrementalCompil
+erRunner.kt:115)
+	at org.jetbrains.kotl
+in.daemon.CompileServi
+ceImplBase.execIncreme
+ntalCompiler(CompileSe
+rviceImpl.kt:636)
+	at org.jetbrains.kotl
+in.daemon.CompileServi
+ceImplBase.access$exec
+IncrementalCompiler(Co
+mpileServiceImpl.kt:10
+1)
+	at org.jetbrains.kotl
+in.daemon.CompileServi
+ceImpl.compile(Compile
+ServiceImpl.kt:1598)
+	at java.base/jdk.inte
+rnal.reflect.NativeMet
+hodAccessorImpl.invoke
+0(Native Method)
+	at java.base/jdk.inte
+rnal.reflect.NativeMet
+hodAccessorImpl.invoke
+(NativeMethodAccessorI
+mpl.java:77)
+	at java.base/jdk.inte
+rnal.reflect.Delegatin
+gMethodAccessorImpl.in
+voke(DelegatingMethodA
+ccessorImpl.java:43)
+	at java.base/java.lan
+g.reflect.Method.invok
+e(Method.java:569)
+	at java.rmi/sun.rmi.s
+erver.UnicastServerRef
+.dispatch(UnicastServe
+rRef.java:360)
+	at java.rmi/sun.rmi.t
+ransport.Transport$1.r
+un(Transport.java:200)
+	at java.rmi/sun.rmi.t
+ransport.Transport$1.r
+un(Transport.java:197)
+	at java.base/java.sec
+urity.AccessController
+.doPrivileged(AccessCo
+ntroller.java:712)
+	at java.rmi/sun.rmi.t
+ransport.Transport.ser
+viceCall(Transport.jav
+a:196)
+	at java.rmi/sun.rmi.t
+ransport.tcp.TCPTransp
+ort.handleMessages(TCP
+Transport.java:587)
+	at java.rmi/sun.rmi.t
+ransport.tcp.TCPTransp
+ort$ConnectionHandler.
+run0(TCPTransport.java
+:828)
+	at java.rmi/sun.rmi.t
+ransport.tcp.TCPTransp
+ort$ConnectionHandler.
+lambda$run$0(TCPTransp
+ort.java:705)
+	at java.base/java.sec
+urity.AccessController
+.doPrivileged(AccessCo
+ntroller.java:399)
+	at java.rmi/sun.rmi.t
+ransport.tcp.TCPTransp
+ort$ConnectionHandler.
+run(TCPTransport.java:
+704)
+	at java.base/java.uti
+l.concurrent.ThreadPoo
+lExecutor.runWorker(Th
+readPoolExecutor.java:
+1136)
+	at java.base/java.uti
+l.concurrent.ThreadPoo
+lExecutor$Worker.run(T
+hreadPoolExecutor.java
+:635)
+	at java.base/java.lan
+g.Thread.run(Thread.ja
+va:840)
+Caused by: java.io.Fil
+eNotFoundException: C:
+\Users\Admin\OneDrive\
+ProjectForge AI\app\bu
+ild\tmp\kotlin-classes
+\debug\com\projectpilo
+t\ai\data\model\Projec
+tEntity.class (The 
+system cannot find 
+the path specified)
+	at java.base/java.io.
+FileInputStream.open0(
+Native Method)
+	at java.base/java.io.
+FileInputStream.open(F
+ileInputStream.java:21
+6)
+	at java.base/java.io.
+FileInputStream.<init>
+(FileInputStream.java:
+157)
+	at org.jetbrains.kotl
+in.com.intellij.openap
+i.util.io.FileUtil.loa
+dFileBytes(FileUtil.ja
+va:204)
+	at org.jetbrains.kotl
+in.com.intellij.openap
+i.vfs.local.CoreLocalV
+irtualFile.contentsToB
+yteArray(CoreLocalVirt
+ualFile.java:98)
+	at org.jetbrains.kotl
+in.load.kotlin.Virtual
+FileKotlinClass.getFil
+eContents(VirtualFileK
+otlinClass.kt:36)
+	... 76 more
+
+Errors were stored into C:\Users\Admin\OneDrive\ProjectForge AI\.gradle\kotlin\errors\errors-1771964533229.log
+
+> Task :app:compileDebugKotlin FAILED
+w: Detected multiple Kotlin daemon sessions at kotlin\sessions
+
+FAILURE: Build failed 
+with an exception.
+
+* What went wrong:
+Execution failed for 
+task ':app:compileDebu
+gKotlin'.
+> A failure occurred 
+while executing org.je
+tbrains.kotlin.compile
+rRunner.GradleCompiler
+RunnerWithWorkers$Grad
+leKotlinCompilerWorkAc
+tion
+   > Internal 
+compiler error. See 
+log for more details
+
+* Try:
+> Run with 
+--stacktrace option 
+to get the stack 
+trace.
+> Run with --info or 
+--debug option to get 
+more log output.
+> Run with --scan to 
+get full insights.
+> Get more help at htt
+ps://help.gradle.org.
+
+BUILD FAILED in 1m 4s
+31 actionable tasks: 13 executed, 18 up-to-date

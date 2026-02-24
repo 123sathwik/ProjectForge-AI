@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_dashboard">
+
+    <fragment
+        android:id="@+id/navigation_projects"
+        android:name="com.projectpilot.ai.ui.project.ProjectsFragment"
+        android:label="My Projects"
+        tools:layout="@layout/fragment_projects">
+        <action
+            android:id="@+id/action_projects_to_implementation"
+            app:destination="@id/navigation_project_implementation" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_dashboard"
+        android:name="com.projectpilot.ai.ui.dashboard.DashboardFragment"
+        android:label="@string/nav_dashboard"
+        tools:layout="@layout/fragment_dashboard">
+        <action
+            android:id="@+id/action_dashboard_to_ideaInput"
+            app:destination="@id/navigation_project_idea_input" />
+        <action
+            android:id="@+id/action_dashboard_to_projectBlueprintFragment"
+            app:destination="@id/navigation_project_blueprint" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_project_idea_input"
+        android:name="com.projectpilot.ai.ui.project.ProjectIdeaInputFragment"
+        android:label="Project Idea"
+        tools:layout="@layout/fragment_project_idea_input">
+        <action
+            android:id="@+id/action_ideaInput_to_blueprint"
+            app:destination="@id/navigation_project_blueprint" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_create_project"
+        android:name="com.projectpilot.ai.ui.project.CreateProjectFragment"
+        android:label="New Project"
+        tools:layout="@layout/fragment_create_project">
+        <action
+            android:id="@+id/action_createProject_to_analysis"
+            app:destination="@id/navigation_project_analysis" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_project_analysis"
+        android:name="com.projectpilot.ai.ui.project.ProjectAnalysisFragment"
+        android:label="Project Analysis"
+        tools:layout="@layout/fragment_project_analysis">
+        <argument
+            android:name="projectId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_project_blueprint"
+        android:name="com.projectpilot.ai.ui.project.ProjectBlueprintFragment"
+        android:label="Project Blueprint"
+        tools:layout="@layout/fragment_project_blueprint">
+        <action
+            android:id="@+id/action_blueprint_to_customization"
+            app:destination="@id/navigation_stack_customization" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_stack_customization"
+        android:name="com.projectpilot.ai.ui.project.StackCustomizationFragment"
+        android:label="Customize Stack"
+        tools:layout="@layout/fragment_stack_customization">
+        <action
+            android:id="@+id/action_customization_to_build"
+            app:destination="@id/navigation_build_project" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_build_project"
+        android:name="com.projectpilot.ai.ui.project.BuildProjectFragment"
+        android:label="Building Project"
+        tools:layout="@layout/fragment_build_project">
+        <action
+            android:id="@+id/action_build_to_implementation"
+            app:destination="@id/navigation_project_implementation"
+            app:popUpTo="@id/navigation_dashboard" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_project_implementation"
+        android:name="com.projectpilot.ai.ui.project.ProjectImplementationFragment"
+        android:label="Architect Report"
+        tools:layout="@layout/fragment_project_implementation">
+        <action
+            android:id="@+id/action_implementation_to_assistant"
+            app:destination="@id/navigation_project_assistant" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_project_assistant"
+        android:name="com.projectpilot.ai.ui.project.ProjectAssistantFragment"
+        android:label="Development Assistant"
+        tools:layout="@layout/fragment_project_assistant" />
+
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="com.projectpilot.ai.ui.profile.ProfileFragment"
+        android:label="My Profile"
+        tools:layout="@layout/fragment_profile" />
+
+</navigation>
